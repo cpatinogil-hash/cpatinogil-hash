@@ -5,7 +5,7 @@
 - 📊 I build Power BI dashboards and KPI reports for sales and operations.
 - 🧮 I work with Excel, SQL and Python to clean, model and explain data.
 - 🏢 Experience as a BI Analyst at Samsung Electronics, bilingual customer service supervisor (Concentrix) and administrative coordinator.
-- 🌎 Spanish (native) · English (B2+) · Portuguese (C1)
+- 🌎 Spanish (native) · English (C1) · Portuguese (B2)
 - 🔎 Open to Data Analyst and BI Analyst roles, remote or in Bogotá.
 
 ## Toolbox
